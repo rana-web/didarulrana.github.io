@@ -1,0 +1,21 @@
+RANA PORTFOLIO — LOCAL PREVIEW (NO PYTHON / NO NODE)
+
+1. Extract this ZIP to a folder on your Windows PC.
+2. Double-click start-local.bat.
+3. Your browser opens http://localhost:8000/
+4. Keep the PowerShell window open while browsing.
+5. Press Ctrl+C in that window to stop the local server.
+
+DEPLOY TO GITHUB PAGES
+- Upload the CONTENTS of this folder to the root of your GitHub Pages repository.
+- Keep the folder structure and relative paths unchanged.
+- Commit/push to the branch configured for GitHub Pages.
+- Open https://rana-web.github.io/ after deployment completes.
+
+NOTES
+- Light and Night themes are both included; your choice is saved in browser storage.
+- Certificate tiles are clearly marked sample previews. Replace with original scans before public release.
+- Research cards are proposed topics, not claims of completed research.
+- Project cards are experience-based showcases; add screenshots and specific project evidence as available.
+- Contact uses mailto and does not require a backend service.
+- No Python, Node.js, npm, database or build step is needed.
